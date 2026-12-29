@@ -1,0 +1,6 @@
+{
+  "name": "DiabloSpace",
+  "description": "Futuristic mecha Game Booster with Turbo Mode, Voice Changer, RGB Crosshair overlay, live ping monitor, and quick edge sidebar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

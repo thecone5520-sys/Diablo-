@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">DiabloSpace</string>
+    <string name="nav_space">Space</string>
+    <string name="nav_voice">Voice</string>
+    <string name="nav_tools">HUD</string>
+    <string name="nav_monitor">Radar</string>
+</resources>
